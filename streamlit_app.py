@@ -1,7 +1,7 @@
 import streamlit as st
 from model import train, predict
 
-st.title("Bangladesh Electricity Demand Forecast")
+st.title("Bangladesh dhaka Electricity Demand ")
 model, best, scores, df, target = st.cache_resource(train)()
 st.line_chart(df.set_index("date")["y"])
 st.dataframe(scores, hide_index=True)
